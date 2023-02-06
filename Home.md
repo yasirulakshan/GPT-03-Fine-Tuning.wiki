@@ -26,6 +26,7 @@ openai.api_key = <YOUR_API_KEY>
 [How to get OpenAI Api key](https://platform.openai.com/account/api-keys)
 
 ## Preparing our data set for feed
-To Fine-Tune application 
+To Fine-Tune GPT-03 need to give data in a specific format. OpenAI provides a tool for creating well-organized data in this format. 
+### Format of data to be given.
 
 
