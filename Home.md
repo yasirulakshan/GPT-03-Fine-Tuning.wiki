@@ -17,5 +17,15 @@ import pickle
 import tiktoken
 
 COMPLETIONS_MODEL = <YOUR_MODEL>      #to get a pretrained model just use this "text-davinci-003"
-EMBEDDING_MODEL = "text-embedding-ada-002"
 ```
+
+## Adding OpenAI Api key to the code
+```Python
+openai.api_key = <YOUR_API_KEY>
+```
+[How to get OpenAI Api key](https://platform.openai.com/account/api-keys)
+
+## Preparing our data set for feed
+To Fine-Tune application 
+
+
